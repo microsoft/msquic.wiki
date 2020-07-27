@@ -8,6 +8,7 @@ The following are a set of instructions to set up an Azure Pipeline test machine
 
 ## Machine Setup
 
+- Copy `sfpcopy.exe` into C:\Windows\System32
 - Disable Windows Defender
 - Install the latest PowerShell: `iex "& { $(irm https://aka.ms/install-powershell.ps1) } -UseMSI"`
 - Download and install VS build tools:
