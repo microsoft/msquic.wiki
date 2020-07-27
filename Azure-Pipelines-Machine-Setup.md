@@ -30,9 +30,10 @@ bcdedit /debug on
   - Connect to `https://dev.azure.com/ms`
   - Use the PAT (ping me to ask for it)
   - Add to `MsQuic-Win-Latest` pool
-  - Run it as a service, using the default account.
+  - Use `w` for the work folder name
+  - Run it as a service, using the default account
 - Open 'Services' and find the Azure Pipelines service that was created
-- Change the service to run a Local System.
-  - Then stop and restart it.
-- Change the service to run as Administrator.
-  - Then stop and restart it.
+- Change the service to run a Local System
+  - Then stop and restart it
+- Change the service to run as Administrator
+  - Then stop and restart it
