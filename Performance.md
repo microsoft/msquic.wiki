@@ -13,5 +13,12 @@ You can find our performance dashboard [here](https://msit.powerbi.com/view?r=ey
 
 The table above includes the specs for the machines that are used to generate our performance numbers.
 
-## TODO
+## Scenarios
+
+### Throughput
+
+### Request Per Second (RPS)
+
+## To Do List
+
 * Make PowerBi dashboard more presentable, with proper scaling.
