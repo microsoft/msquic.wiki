@@ -29,8 +29,7 @@ Config Changed : Added New Event: PeerPreferredAddress
 src/core/CMakeFiles/core.clog.dir/build.make:106: recipe for target 'inc/core.clog/connection.c.clog.h' failed
 
 ```
-This error indicates the sidecar needs to be updated before the build will pass. The best way to accomplish this (currently) is to set the development mode flag and rebuild:
+This error indicates the sidecar needs to be updated before the build will pass. The best way to accomplish this (currently) is to set the UpdateClog  flag and rebuild:
 ```PowerShell
-$env:CLOG_DEVELOPMENT_MODE=1
-./scripts/build.ps1
+./scripts/build.ps1 -UpdateClog
 ```
