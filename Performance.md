@@ -4,7 +4,7 @@ You can find our performance dashboard [here](https://msit.powerbi.com/view?r=ey
 
 | Part         | Count | Model                                                               | Comment               |
 |--------------|:-----:|---------------------------------------------------------------------|-----------------------|
-| CPU          | 2     | Intel Zeon Gold 6230                                                | 20 cores / 40 threads |
+| CPU          | 2     | Intel Xeon Gold 6230                                                | 20 cores / 40 threads |
 | Boot Storage | 1     | Intel S4610 480GB SSD SATA 5Gbps                                    |                       |
 | Data Storage | 1     | Intel P460 1.6TB U.2 NVMe                                           |                       |
 | RAM          | 12    | 32GB RDIMM, DDR4 2933MT/s, Dual Rank                                | 384GB                 |
