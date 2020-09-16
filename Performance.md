@@ -21,6 +21,8 @@ We implement the QUIC performance protocol outlined [here](https://github.com/ni
 
 ### Request Per Second (RPS)
 
+### Handshakes Per Second (HPS)
+
 ## To Do List
 
 * Make PowerBi dashboard more presentable, with proper scaling.
