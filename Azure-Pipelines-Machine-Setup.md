@@ -2,7 +2,7 @@ The following are a set of instructions to set up an Azure Pipeline test machine
 
 ## Windows OS Install
 
-- Install the latest Windows Server Datacenter (desktop) SKU, ideally from the RSMASTER branch if possible, since symbols persist the longest for that branch.
+- Install the latest Windows Server Datacenter (desktop) SKU, ideally from the RS_PRERELEASE branch if possible, since symbols persist the longest for that branch.
 - Log in as Administrator.
 - Make sure to activate it. If necessary grab a product key from the internal website.
 
