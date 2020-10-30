@@ -16,9 +16,3 @@ The table above includes the specs for the machines that are used to generate ou
 ## Scenarios
 
 We implement the QUIC performance protocol outlined [here](https://github.com/nibanks/quic-perf/blob/master/draft-banks-quic-performance.md).
-
-### Throughput
-
-### Request Per Second (RPS)
-
-### Handshakes Per Second (HPS)
