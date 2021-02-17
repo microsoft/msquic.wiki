@@ -1,4 +1,4 @@
-You can find our performance dashboard [here](https://aka.ms/msquicperformance).
+You can find our performance dashboard at https://aka.ms/msquicperformance.
 
 ## Hardware Specs
 
@@ -15,4 +15,4 @@ The table above includes the specs for the machines that are used to generate ou
 
 ## Scenarios
 
-We implement the QUIC performance protocol outlined [here](https://tools.ietf.org/html/draft-banks-quic-performance).
+We implement the QUIC performance protocol defined [here](https://tools.ietf.org/html/draft-banks-quic-performance).
