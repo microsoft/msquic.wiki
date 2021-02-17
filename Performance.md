@@ -15,4 +15,4 @@ The table above includes the specs for the machines that are used to generate ou
 
 ## Scenarios
 
-We implement the QUIC performance protocol outlined [here](https://tools.ietf.org/html/draft-banks-quic-performance-00).
+We implement the QUIC performance protocol outlined [here](https://tools.ietf.org/html/draft-banks-quic-performance).
